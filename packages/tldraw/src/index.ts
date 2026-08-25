@@ -2,6 +2,7 @@
 
 import { registerTldrawLibraryVersion } from '@tldraw/editor'
 export { getPointsFromDrawSegment, getPointsFromDrawSegments } from './lib/shapes/draw/getPath'
+export { addRoundedRectPath } from './lib/shapes/shared/addRoundedRectPath'
 export {
 	PathBuilder,
 	PathBuilderGeometry2d,
